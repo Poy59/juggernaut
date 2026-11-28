@@ -1,4 +1,4 @@
-# Juggernaut Win 6.49
+# Juggernaut Win 6.50
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
@@ -24,7 +24,7 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 1.7 | tous les réglages au même endroit | all settings in one place |
 | [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.18 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.14 | le dock du bas | the bottom dock |
-| [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.15 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
+| [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.16 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
 | [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.11 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
 | [JUGGAMP](https://github.com/Poy59/juggernaut/raw/main/JuggernautJuggamp-Setup.exe) | 0.17 | le lecteur de musique à skins | the skinnable music player |
 | [JuggPad](https://github.com/Poy59/juggernaut/raw/main/JuggPad-Setup.exe) | 1.2 | bloc-notes ultra léger | ultra-light notepad |
@@ -36,7 +36,7 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Matériel](https://github.com/Poy59/juggernaut/raw/main/JuggernautMateriel-Setup.exe) | 0.8 | ton PC en détail | your PC in detail |
 | [Lumières](https://github.com/Poy59/juggernaut/raw/main/JuggernautLumieres-Setup.exe) | 0.17 | éclairage RGB | RGB lighting |
 | [Souris](https://github.com/Poy59/juggernaut/raw/main/JuggernautSouris-Setup.exe) | 0.3 | réglages de la souris | mouse settings |
-| [Caméra](https://github.com/Poy59/juggernaut/raw/main/JuggernautCamera-Setup.exe) | 0.1 | webcam : photo et vidéo | webcam: photo and video |
+| [Caméra](https://github.com/Poy59/juggernaut/raw/main/JuggernautCamera-Setup.exe) | 0.2 | webcam : photo et vidéo | webcam: photo and video |
 | [Disques](https://github.com/Poy59/juggernaut/raw/main/JuggernautDisques-Setup.exe) | 0.7 | gestion des disques | disk management |
 | [Son](https://github.com/Poy59/juggernaut/raw/main/JuggernautSon-Setup.exe) | 0.8 | volume par application | per-app volume |
 | [Processus](https://github.com/Poy59/juggernaut/raw/main/JuggernautProcessus-Setup.exe) | 0.10 | programmes en cours | running programs |
