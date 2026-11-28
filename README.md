@@ -1,21 +1,27 @@
-# Juggernaut Win 6.28
+# Juggernaut Win 6.29
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
 ## Installer / Install
 
-👉 Télécharge le pack complet dans **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (Juggernaut-Pack-v6.28.zip), extrais-le et lance `JuggernautInstallation.exe`.
+👉 Télécharge le pack complet dans **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (le fichier Juggernaut-Pack), extrais-le et lance `JuggernautInstallation.exe`.
 Ensuite, le **Juggernaut Store** installe tout seul les mises à jour : tu n'as plus besoin de revenir ici.
 
-👉 Download the full pack from **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (Juggernaut-Pack-v6.28.zip), extract it and run `JuggernautInstallation.exe`.
+👉 Download the full pack from **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (the Juggernaut-Pack file), extract it and run `JuggernautInstallation.exe`.
 After that, the **Juggernaut Store** installs updates by itself: no need to come back here.
+
+## Soutenir / Support
+
+❤ Juggernaut Win est gratuit. Pour soutenir le projet / to support the project : **[ko-fi.com/juggernautwin](https://ko-fi.com/juggernautwin)**
+
+Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 
 ## Versions actuelles / Current versions
 
 | Appli / App | Version | Rôle | Role |
 |---|---|---|---|
-| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.48 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
-| [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 1.5 | tous les réglages au même endroit | all settings in one place |
+| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.49 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
+| [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 1.6 | tous les réglages au même endroit | all settings in one place |
 | [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.14 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.12 | le dock du bas | the bottom dock |
 | [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.14 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |

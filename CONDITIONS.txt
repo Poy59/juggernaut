@@ -1,0 +1,78 @@
+JUGGERNAUT WIN — CONDITIONS D'UTILISATION
+© 2026 Patrick Payen — tous droits réservés.
+
+1. Gratuit pour le moment
+   Juggernaut Win et ses programmes (Store, Barre, Dock, Paramètres, Atoll, Fichiers, JUGGAMP, JuggPad,
+   Images, Dessin, BD, Mail, Agenda, Matériel, Lumières, Souris, Disques, Son, Processus, Réseau, Capture,
+   Archives, Installation, Clé) sont gratuits, pour les particuliers comme pour les entreprises.
+   Patrick Payen se réserve le droit de rendre payantes les versions futures. Une version déjà
+   téléchargée gratuitement le reste.
+
+2. Source officielle
+   Juggernaut Win se télécharge uniquement depuis https://github.com/Poy59/juggernaut
+   Il est interdit de le redistribuer ailleurs (autres sites, clés USB vendues, forums, archives…)
+   sans l'accord écrit de Patrick Payen.
+
+3. Pas de modification
+   Il est interdit de modifier, décompiler, désassembler ou revendre les programmes, en tout ou en partie,
+   sauf dans les cas où la loi l'autorise expressément.
+
+4. Noms et logos
+   Les noms « Juggernaut », « Juggernaut Win », « Atoll », « JUGGAMP », « JuggPad » et leurs icônes
+   appartiennent à Patrick Payen.
+
+5. Vie privée
+   Juggernaut Win ne collecte aucune donnée personnelle et n'envoie rien à Patrick Payen.
+   Les seules connexions à Internet servent aux fonctions que tu utilises (mises à jour depuis GitHub,
+   météo, recherche, téléchargements…).
+
+6. Sans garantie
+   Juggernaut Win est fourni « tel quel », sans aucune garantie. Patrick Payen ne peut pas être tenu
+   responsable d'un dommage, d'une panne ou d'une perte de données liés à son utilisation,
+   dans les limites prévues par la loi.
+
+7. Programmes tiers
+   Les programmes d'autres éditeurs installés par Juggernaut (Steam, Discord, mpv, 7-Zip…) restent soumis
+   à leur propre licence (voir LICENCES.txt).
+
+8. Soutenir le projet
+   Les dons sont libres et facultatifs ; ils ne donnent aucun droit particulier sur le logiciel.
+
+──────────────────────────────────────────────────────────────
+
+JUGGERNAUT WIN — TERMS OF USE
+© 2026 Patrick Payen — all rights reserved.
+
+1. Free for now
+   Juggernaut Win and its programs are free, for individuals and companies alike.
+   Patrick Payen reserves the right to charge for future versions. A version already downloaded for free
+   stays free.
+
+2. Official source
+   Juggernaut Win is only distributed from https://github.com/Poy59/juggernaut
+   Redistributing it elsewhere (other websites, sold USB keys, forums, archives…) is not allowed
+   without Patrick Payen's written consent.
+
+3. No modification
+   Modifying, decompiling, disassembling or reselling the programs, in whole or in part, is not allowed,
+   except where the law expressly permits it.
+
+4. Names and logos
+   The names "Juggernaut", "Juggernaut Win", "Atoll", "JUGGAMP", "JuggPad" and their icons belong to
+   Patrick Payen.
+
+5. Privacy
+   Juggernaut Win collects no personal data and sends nothing to Patrick Payen.
+   Internet connections are only used by the features you use (updates from GitHub, weather, search,
+   downloads…).
+
+6. No warranty
+   Juggernaut Win is provided "as is", without any warranty. Patrick Payen cannot be held liable for any
+   damage, failure or data loss resulting from its use, to the extent permitted by law.
+
+7. Third-party programs
+   Programs from other publishers installed by Juggernaut (Steam, Discord, mpv, 7-Zip…) remain subject to
+   their own licence (see LICENCES.txt).
+
+8. Supporting the project
+   Donations are voluntary and optional; they grant no special rights over the software.
