@@ -1,4 +1,4 @@
-# Juggernaut Win 6.40
+# Juggernaut Win 6.41
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
@@ -39,7 +39,7 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Caméra](https://github.com/Poy59/juggernaut/raw/main/JuggernautCamera-Setup.exe) | 0.1 | webcam : photo et vidéo | webcam: photo and video |
 | [Disques](https://github.com/Poy59/juggernaut/raw/main/JuggernautDisques-Setup.exe) | 0.7 | gestion des disques | disk management |
 | [Son](https://github.com/Poy59/juggernaut/raw/main/JuggernautSon-Setup.exe) | 0.8 | volume par application | per-app volume |
-| [Processus](https://github.com/Poy59/juggernaut/raw/main/JuggernautProcessus-Setup.exe) | 0.9 | programmes en cours | running programs |
+| [Processus](https://github.com/Poy59/juggernaut/raw/main/JuggernautProcessus-Setup.exe) | 0.10 | programmes en cours | running programs |
 | [Réseau](https://github.com/Poy59/juggernaut/raw/main/JuggernautReseau-Setup.exe) | 1.3 | Wi-Fi, Ethernet, Bluetooth | Wi-Fi, Ethernet, Bluetooth |
 | [Capture](https://github.com/Poy59/juggernaut/raw/main/JuggernautCapture-Setup.exe) | 0.14 | captures d'écran | screenshots |
 | [Archives](https://github.com/Poy59/juggernaut/raw/main/JuggernautArchives-Setup.exe) | 0.12 | ZIP, 7Z, RAR… | ZIP, 7Z, RAR… |
