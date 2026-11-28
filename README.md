@@ -1,13 +1,13 @@
-# Juggernaut Win 6.26
+# Juggernaut Win 6.27
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
 ## Installer / Install
 
-👉 Télécharge le pack complet dans **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (Juggernaut-Pack-v6.26.zip), extrais-le et lance `JuggernautInstallation.exe`.
+👉 Télécharge le pack complet dans **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (Juggernaut-Pack-v6.27.zip), extrais-le et lance `JuggernautInstallation.exe`.
 Ensuite, le **Juggernaut Store** installe tout seul les mises à jour : tu n'as plus besoin de revenir ici.
 
-👉 Download the full pack from **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (Juggernaut-Pack-v6.26.zip), extract it and run `JuggernautInstallation.exe`.
+👉 Download the full pack from **[Releases](https://github.com/Poy59/juggernaut/releases/latest)** (Juggernaut-Pack-v6.27.zip), extract it and run `JuggernautInstallation.exe`.
 After that, the **Juggernaut Store** installs updates by itself: no need to come back here.
 
 ## Versions actuelles / Current versions
@@ -17,7 +17,7 @@ After that, the **Juggernaut Store** installs updates by itself: no need to come
 | [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.48 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
 | [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 1.5 | tous les réglages au même endroit | all settings in one place |
 | [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.14 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
-| [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.11 | le dock du bas | the bottom dock |
+| [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.12 | le dock du bas | the bottom dock |
 | [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.14 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
 | [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.8 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
 | [JUGGAMP](https://github.com/Poy59/juggernaut/raw/main/JuggernautJuggamp-Setup.exe) | 0.11 | le lecteur de musique à skins | the skinnable music player |
@@ -34,7 +34,7 @@ After that, the **Juggernaut Store** installs updates by itself: no need to come
 | [Son](https://github.com/Poy59/juggernaut/raw/main/JuggernautSon-Setup.exe) | 0.8 | volume par application | per-app volume |
 | [Processus](https://github.com/Poy59/juggernaut/raw/main/JuggernautProcessus-Setup.exe) | 0.9 | programmes en cours | running programs |
 | [Réseau](https://github.com/Poy59/juggernaut/raw/main/JuggernautReseau-Setup.exe) | 1.3 | Wi-Fi, Ethernet, Bluetooth | Wi-Fi, Ethernet, Bluetooth |
-| [Capture](https://github.com/Poy59/juggernaut/raw/main/JuggernautCapture-Setup.exe) | 0.11 | captures d'écran | screenshots |
+| [Capture](https://github.com/Poy59/juggernaut/raw/main/JuggernautCapture-Setup.exe) | 0.12 | captures d'écran | screenshots |
 | [Archives](https://github.com/Poy59/juggernaut/raw/main/JuggernautArchives-Setup.exe) | 0.12 | ZIP, 7Z, RAR… | ZIP, 7Z, RAR… |
 
 Les fichiers `.exe` de cette page sont les installateurs utilisés par le Store ; `versions.ini` lui indique les versions et leurs empreintes SHA-256.
