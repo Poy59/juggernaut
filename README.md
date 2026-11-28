@@ -1,4 +1,4 @@
-# Juggernaut Win 6.52
+# Juggernaut Win 6.53
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
@@ -20,8 +20,8 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 
 | Appli / App | Version | Rôle | Role |
 |---|---|---|---|
-| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.54 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
-| [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 1.7 | tous les réglages au même endroit | all settings in one place |
+| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.55 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
+| [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 1.8 | tous les réglages au même endroit | all settings in one place |
 | [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.18 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.15 | le dock du bas | the bottom dock |
 | [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.16 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
