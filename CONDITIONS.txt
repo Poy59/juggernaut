@@ -1,17 +1,17 @@
 JUGGERNAUT WIN — CONDITIONS D'UTILISATION
-© 2026 Patrick Payen — tous droits réservés.
+© 2026 Juggernaut Team — tous droits réservés.
 
 1. Gratuit pour le moment
    Juggernaut Win et ses programmes (Store, Barre, Dock, Paramètres, Atoll, Fichiers, JUGGAMP, JuggPad,
    Images, Dessin, BD, Mail, Agenda, Matériel, Lumières, Souris, Disques, Son, Processus, Réseau, Capture,
-   Archives, Caméra, Démarrage, Périphériques, Installation, Clé) sont gratuits, pour les particuliers comme pour les entreprises.
-   Patrick Payen se réserve le droit de rendre payantes les versions futures. Une version déjà
+   Archives, Caméra, Démarrage, Périphériques, Vigie, Installation, Clé) sont gratuits, pour les particuliers comme pour les entreprises.
+   La Juggernaut Team se réserve le droit de rendre payantes les versions futures. Une version déjà
    téléchargée gratuitement le reste.
 
 2. Source officielle
    Juggernaut Win se télécharge uniquement depuis https://github.com/Poy59/juggernaut
    Il est interdit de le redistribuer ailleurs (autres sites, clés USB vendues, forums, archives…)
-   sans l'accord écrit de Patrick Payen.
+   sans l'accord écrit de la Juggernaut Team.
 
 3. Pas de modification
    Il est interdit de modifier, décompiler, désassembler ou revendre les programmes, en tout ou en partie,
@@ -19,15 +19,15 @@ JUGGERNAUT WIN — CONDITIONS D'UTILISATION
 
 4. Noms et logos
    Les noms « Juggernaut », « Juggernaut Win », « Atoll », « JUGGAMP », « JuggPad » et leurs icônes
-   appartiennent à Patrick Payen.
+   appartiennent à la Juggernaut Team.
 
 5. Vie privée
-   Juggernaut Win ne collecte aucune donnée personnelle et n'envoie rien à Patrick Payen.
+   Juggernaut Win ne collecte aucune donnée personnelle et n'envoie rien à la Juggernaut Team.
    Les seules connexions à Internet servent aux fonctions que tu utilises (mises à jour depuis GitHub,
    météo, recherche, téléchargements…).
 
 6. Sans garantie
-   Juggernaut Win est fourni « tel quel », sans aucune garantie. Patrick Payen ne peut pas être tenu
+   Juggernaut Win est fourni « tel quel », sans aucune garantie. La Juggernaut Team ne peut pas être tenue
    responsable d'un dommage, d'une panne ou d'une perte de données liés à son utilisation,
    dans les limites prévues par la loi.
 
@@ -41,17 +41,17 @@ JUGGERNAUT WIN — CONDITIONS D'UTILISATION
 ──────────────────────────────────────────────────────────────
 
 JUGGERNAUT WIN — TERMS OF USE
-© 2026 Patrick Payen — all rights reserved.
+© 2026 Juggernaut Team — all rights reserved.
 
 1. Free for now
    Juggernaut Win and its programs are free, for individuals and companies alike.
-   Patrick Payen reserves the right to charge for future versions. A version already downloaded for free
+   The Juggernaut Team reserves the right to charge for future versions. A version already downloaded for free
    stays free.
 
 2. Official source
    Juggernaut Win is only distributed from https://github.com/Poy59/juggernaut
    Redistributing it elsewhere (other websites, sold USB keys, forums, archives…) is not allowed
-   without Patrick Payen's written consent.
+   without the Juggernaut Team's written consent.
 
 3. No modification
    Modifying, decompiling, disassembling or reselling the programs, in whole or in part, is not allowed,
@@ -59,15 +59,15 @@ JUGGERNAUT WIN — TERMS OF USE
 
 4. Names and logos
    The names "Juggernaut", "Juggernaut Win", "Atoll", "JUGGAMP", "JuggPad" and their icons belong to
-   Patrick Payen.
+   the Juggernaut Team.
 
 5. Privacy
-   Juggernaut Win collects no personal data and sends nothing to Patrick Payen.
+   Juggernaut Win collects no personal data and sends nothing to the Juggernaut Team.
    Internet connections are only used by the features you use (updates from GitHub, weather, search,
    downloads…).
 
 6. No warranty
-   Juggernaut Win is provided "as is", without any warranty. Patrick Payen cannot be held liable for any
+   Juggernaut Win is provided "as is", without any warranty. The Juggernaut Team cannot be held liable for any
    damage, failure or data loss resulting from its use, to the extent permitted by law.
 
 7. Third-party programs
