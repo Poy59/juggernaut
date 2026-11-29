@@ -1,4 +1,4 @@
-# Juggernaut Win 6.65
+# Juggernaut Win 6.66
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
