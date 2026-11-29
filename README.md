@@ -1,4 +1,4 @@
-# Juggernaut Win 6.59
+# Juggernaut Win 6.60
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
@@ -20,11 +20,11 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 
 | Appli / App | Version | Rôle | Role |
 |---|---|---|---|
-| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.60 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
-| [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 1.9 | tous les réglages au même endroit | all settings in one place |
-| [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.20 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
+| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.61 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
+| [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 2.0 | tous les réglages au même endroit | all settings in one place |
+| [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.21 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.16 | le dock du bas | the bottom dock |
-| [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.16 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
+| [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.17 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
 | [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.11 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
 | [JUGGAMP](https://github.com/Poy59/juggernaut/raw/main/JuggernautJuggamp-Setup.exe) | 0.17 | le lecteur de musique à skins | the skinnable music player |
 | [JuggPad](https://github.com/Poy59/juggernaut/raw/main/JuggPad-Setup.exe) | 1.2 | bloc-notes ultra léger | ultra-light notepad |
@@ -37,8 +37,8 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Lumières](https://github.com/Poy59/juggernaut/raw/main/JuggernautLumieres-Setup.exe) | 0.17 | éclairage RGB | RGB lighting |
 | [Souris](https://github.com/Poy59/juggernaut/raw/main/JuggernautSouris-Setup.exe) | 0.3 | réglages de la souris | mouse settings |
 | [Caméra](https://github.com/Poy59/juggernaut/raw/main/JuggernautCamera-Setup.exe) | 0.2 | webcam : photo et vidéo | webcam: photo and video |
-| [Démarrage](https://github.com/Poy59/juggernaut/raw/main/JuggernautDemarrage-Setup.exe) | 0.3 | programmes au démarrage de Windows | programs at Windows startup |
-| [Périphériques](https://github.com/Poy59/juggernaut/raw/main/JuggernautPeripheriques-Setup.exe) | 0.3 | gestionnaire de périphériques lisible | readable device manager |
+| [Démarrage](https://github.com/Poy59/juggernaut/raw/main/JuggernautDemarrage-Setup.exe) | 0.4 | programmes au démarrage de Windows | programs at Windows startup |
+| [Périphériques](https://github.com/Poy59/juggernaut/raw/main/JuggernautPeripheriques-Setup.exe) | 0.4 | gestionnaire de périphériques lisible | readable device manager |
 | [Disques](https://github.com/Poy59/juggernaut/raw/main/JuggernautDisques-Setup.exe) | 0.7 | gestion des disques | disk management |
 | [Son](https://github.com/Poy59/juggernaut/raw/main/JuggernautSon-Setup.exe) | 0.8 | volume par application | per-app volume |
 | [Processus](https://github.com/Poy59/juggernaut/raw/main/JuggernautProcessus-Setup.exe) | 0.10 | programmes en cours | running programs |
