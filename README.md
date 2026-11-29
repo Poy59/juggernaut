@@ -1,4 +1,4 @@
-# Juggernaut Win 6.75
+# Juggernaut Win 6.77
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
@@ -20,9 +20,9 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 
 | Appli / App | Version | Rôle | Role |
 |---|---|---|---|
-| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.67 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
+| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.68 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
 | [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 2.0 | tous les réglages au même endroit | all settings in one place |
-| [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.23 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
+| [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.24 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.18 | le dock du bas | the bottom dock |
 | [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.21 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
 | [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.11 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
@@ -31,7 +31,7 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Images](https://github.com/Poy59/juggernaut/raw/main/JuggernautImages-Setup.exe) | 0.13 | visionneuse d'images | image viewer |
 | [Dessin](https://github.com/Poy59/juggernaut/raw/main/JuggernautDessin-Setup.exe) | 0.4 | dessin et retouche | drawing and editing |
 | [BD](https://github.com/Poy59/juggernaut/raw/main/JuggernautBD-Setup.exe) | 0.7 | lecteur de BD (CBZ, CBR…) | comic reader (CBZ, CBR…) |
-| [Mail](https://github.com/Poy59/juggernaut/raw/main/JuggernautMail-Setup.exe) | 0.8 | les mails | email |
+| [Mail](https://github.com/Poy59/juggernaut/raw/main/JuggernautMail-Setup.exe) | 0.9 | les mails | email |
 | [Agenda](https://github.com/Poy59/juggernaut/raw/main/JuggernautAgenda-Setup.exe) | 0.3 | l'agenda | calendar |
 | [Matériel](https://github.com/Poy59/juggernaut/raw/main/JuggernautMateriel-Setup.exe) | 0.8 | ton PC en détail | your PC in detail |
 | [Lumières](https://github.com/Poy59/juggernaut/raw/main/JuggernautLumieres-Setup.exe) | 0.17 | éclairage RGB | RGB lighting |
