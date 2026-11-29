@@ -1,4 +1,4 @@
-# Juggernaut Win 6.83
+# Juggernaut Win 6.84
 
 © 2026 Juggernaut Team — tous droits réservés / all rights reserved.
 
@@ -20,17 +20,17 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 
 | Appli / App | Version | Rôle | Role |
 |---|---|---|---|
-| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.71 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
+| [Juggernaut Store](https://github.com/Poy59/juggernaut/raw/main/JuggernautStore-Setup.exe) | 8.72 | le Store : jeux, rétro, outils et nos applis — fait les mises à jour | the Store: games, retro, tools and our apps — handles updates |
 | [Juggernaut Paramètres](https://github.com/Poy59/juggernaut/raw/main/JuggernautParametres-Setup.exe) | 2.1 | tous les réglages au même endroit | all settings in one place |
 | [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.26 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.20 | le dock du bas | the bottom dock |
 | [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.22 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
-| [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.14 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
+| [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.15 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
 | [JUGGAMP](https://github.com/Poy59/juggernaut/raw/main/JuggernautJuggamp-Setup.exe) | 0.19 | le lecteur de musique à skins | the skinnable music player |
 | [JuggPad](https://github.com/Poy59/juggernaut/raw/main/JuggPad-Setup.exe) | 1.3 | bloc-notes ultra léger | ultra-light notepad |
 | [Images](https://github.com/Poy59/juggernaut/raw/main/JuggernautImages-Setup.exe) | 0.14 | visionneuse d'images | image viewer |
 | [Dessin](https://github.com/Poy59/juggernaut/raw/main/JuggernautDessin-Setup.exe) | 0.5 | dessin et retouche | drawing and editing |
-| [BD](https://github.com/Poy59/juggernaut/raw/main/JuggernautBD-Setup.exe) | 0.8 | lecteur de BD (CBZ, CBR…) | comic reader (CBZ, CBR…) |
+| [BD](https://github.com/Poy59/juggernaut/raw/main/JuggernautBD-Setup.exe) | 0.9 | lecteur de BD (CBZ, CBR…) | comic reader (CBZ, CBR…) |
 | [Mail](https://github.com/Poy59/juggernaut/raw/main/JuggernautMail-Setup.exe) | 0.10 | les mails | email |
 | [Agenda](https://github.com/Poy59/juggernaut/raw/main/JuggernautAgenda-Setup.exe) | 0.4 | l'agenda | calendar |
 | [Matériel](https://github.com/Poy59/juggernaut/raw/main/JuggernautMateriel-Setup.exe) | 0.9 | ton PC en détail | your PC in detail |
