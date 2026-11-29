@@ -1,4 +1,4 @@
-# Juggernaut Win 6.77
+# Juggernaut Win 6.78
 
 © 2026 Patrick Payen — tous droits réservés / all rights reserved.
 
@@ -25,7 +25,7 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Juggernaut Barre](https://github.com/Poy59/juggernaut/raw/main/JuggernautBarre-Setup.exe) | 3.24 | barre du haut, capteurs, MODE JEUX, météo | top bar, sensors, GAME MODE, weather |
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.18 | le dock du bas | the bottom dock |
 | [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.21 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
-| [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.11 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
+| [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.12 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
 | [JUGGAMP](https://github.com/Poy59/juggernaut/raw/main/JuggernautJuggamp-Setup.exe) | 0.17 | le lecteur de musique à skins | the skinnable music player |
 | [JuggPad](https://github.com/Poy59/juggernaut/raw/main/JuggPad-Setup.exe) | 1.2 | bloc-notes ultra léger | ultra-light notepad |
 | [Images](https://github.com/Poy59/juggernaut/raw/main/JuggernautImages-Setup.exe) | 0.13 | visionneuse d'images | image viewer |
