@@ -1,4 +1,4 @@
-# Juggernaut Win 6.79
+# Juggernaut Win 6.80
 
 © 2026 Juggernaut Team — tous droits réservés / all rights reserved.
 
@@ -26,7 +26,7 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Juggernaut Dock](https://github.com/Poy59/juggernaut/raw/main/JuggernautDock-Setup.exe) | 3.19 | le dock du bas | the bottom dock |
 | [Atoll](https://github.com/Poy59/juggernaut/raw/main/JuggernautNavigateur-Setup.exe) | 0.22 | le navigateur : Atoll Recherche, bouclier anti-pub, mots de passe chiffrés | the browser: Atoll Search, ad shield, encrypted passwords |
 | [Fichiers](https://github.com/Poy59/juggernaut/raw/main/JuggernautFichiers-Setup.exe) | 1.13 | le gestionnaire de fichiers (NAS compris) | the file manager (NAS included) |
-| [JUGGAMP](https://github.com/Poy59/juggernaut/raw/main/JuggernautJuggamp-Setup.exe) | 0.18 | le lecteur de musique à skins | the skinnable music player |
+| [JUGGAMP](https://github.com/Poy59/juggernaut/raw/main/JuggernautJuggamp-Setup.exe) | 0.19 | le lecteur de musique à skins | the skinnable music player |
 | [JuggPad](https://github.com/Poy59/juggernaut/raw/main/JuggPad-Setup.exe) | 1.3 | bloc-notes ultra léger | ultra-light notepad |
 | [Images](https://github.com/Poy59/juggernaut/raw/main/JuggernautImages-Setup.exe) | 0.14 | visionneuse d'images | image viewer |
 | [Dessin](https://github.com/Poy59/juggernaut/raw/main/JuggernautDessin-Setup.exe) | 0.5 | dessin et retouche | drawing and editing |
@@ -44,7 +44,7 @@ Conditions d'utilisation / Terms of use : [CONDITIONS.txt](CONDITIONS.txt)
 | [Son](https://github.com/Poy59/juggernaut/raw/main/JuggernautSon-Setup.exe) | 0.9 | volume par application | per-app volume |
 | [Processus](https://github.com/Poy59/juggernaut/raw/main/JuggernautProcessus-Setup.exe) | 0.11 | programmes en cours | running programs |
 | [Réseau](https://github.com/Poy59/juggernaut/raw/main/JuggernautReseau-Setup.exe) | 1.4 | Wi-Fi, Ethernet, Bluetooth | Wi-Fi, Ethernet, Bluetooth |
-| [Capture](https://github.com/Poy59/juggernaut/raw/main/JuggernautCapture-Setup.exe) | 0.15 | captures d'écran | screenshots |
+| [Capture](https://github.com/Poy59/juggernaut/raw/main/JuggernautCapture-Setup.exe) | 0.16 | captures d'écran | screenshots |
 | [Archives](https://github.com/Poy59/juggernaut/raw/main/JuggernautArchives-Setup.exe) | 0.13 | ZIP, 7Z, RAR… | ZIP, 7Z, RAR… |
 
 Les fichiers `.exe` de cette page sont les installateurs utilisés par le Store ; `versions.ini` lui indique les versions et leurs empreintes SHA-256.
