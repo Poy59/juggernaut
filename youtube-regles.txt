@@ -1,7 +1,7 @@
 # Juggernaut — règles YouTube d'Atoll (relues chaque jour par Atoll 0.52+)
-version=1
-# clés retirées des données de la vidéo (pubs jamais demandées)
-cles=adPlacements,playerAds,adSlots,adBreakHeartbeatParams
+version=2
+# clés retirées des données de la vidéo — v2 : vide (YouTube bloque la lecture si on les retire ; on saute les pubs à la place)
+cles=
 # éléments cachés (un sélecteur CSS par virgule)
 cacher=ytd-ad-slot-renderer,ytd-in-feed-ad-layout-renderer,#player-ads,#masthead-ad,ytd-promoted-sparkles-web-renderer,ytd-promoted-video-renderer,ytd-companion-slot-renderer,ytd-banner-promo-renderer,ytd-statement-banner-renderer,ytd-video-masthead-ad-v3-renderer,ytd-search-pyv-renderer,ytd-merch-shelf-renderer,ytd-player-legacy-desktop-watch-ads-renderer,.ytp-ad-overlay-container,.ytp-ad-image-overlay,ytd-rich-item-renderer:has(ytd-ad-slot-renderer),ytd-rich-section-renderer:has(ytd-statement-banner-renderer),ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],ytm-promoted-sparkles-web-renderer,ad-slot-renderer
 # lecteur en train de passer une pub (filet de secours)
